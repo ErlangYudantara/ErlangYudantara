@@ -19,7 +19,7 @@
 
 <div align="center">
 
-## ⚔️ _This aint race, but i still take the first place_
+## ⚔️  _This aint race, but i still take the first place_
 
 </div>
 
@@ -81,9 +81,9 @@
 ## 👾 PAC-MAN
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ErlangYudantara/ErlangYudantara/output/pacman-contribution-graph-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ErlangYudantara/ErlangYudantara/output/pacman-contribution-graph.svg" />
-  <img alt="pacman animation" src="https://raw.githubusercontent.com/ErlangYudantara/ErlangYudantara/output/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ErlangYudantara/ErlangYudantara/output-pacman/pacman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ErlangYudantara/ErlangYudantara/output-pacman/pacman-contribution-graph.svg" />
+  <img alt="pacman animation" src="https://raw.githubusercontent.com/ErlangYudantara/ErlangYudantara/output-pacman/pacman-contribution-graph-dark.svg" />
 </picture>
 
 </div>
