@@ -37,27 +37,46 @@
 
 ## 📂 FEATURED PROJECTS
 
-<a href="https://github.com/ErlangYudantara/SILFAK">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=ErlangYudantara&repo=SILFAK&theme=tokyonight&bg_color=0d1117&border_color=e48fcb" />
-</a>
-<a href="https://github.com/ErlangYudantara/Portofolio-Erlang-Yudantara-2026">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=ErlangYudantara&repo=Portofolio-Erlang-Yudantara-2026&theme=tokyonight&bg_color=0d1117&border_color=e48fcb" />
-</a>
-<a href="https://github.com/ErlangYudantara/GameOpera">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=ErlangYudantara&repo=GameOpera&theme=tokyonight&bg_color=0d1117&border_color=e48fcb" />
-</a>
-<a href="https://github.com/ErlangYudantara/ProjectUasWeb">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=ErlangYudantara&repo=ProjectUasWeb&theme=tokyonight&bg_color=0d1117&border_color=e48fcb" />
-</a>
-<a href="https://github.com/ErlangYudantara/Apps-SCM-SentraTahuTempe">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=ErlangYudantara&repo=Apps-SCM-SentraTahuTempe&theme=tokyonight&bg_color=0d1117&border_color=e48fcb" />
-</a>
-<a href="https://github.com/ErlangYudantara/job-queue-kelompok-4">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=ErlangYudantara&repo=job-queue-kelompok-4&theme=tokyonight&bg_color=0d1117&border_color=e48fcb" />
-</a>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ErlangYudantara/SILFAK">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=ErlangYudantara&repo=SILFAK&theme=tokyonight&bg_color=0d1117&border_color=e48fcb&description_lines_count=3" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ErlangYudantara/Portofolio-Erlang-Yudantara-2026">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=ErlangYudantara&repo=Portofolio-Erlang-Yudantara-2026&theme=tokyonight&bg_color=0d1117&border_color=e48fcb&description_lines_count=3" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ErlangYudantara/GameOpera">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=ErlangYudantara&repo=GameOpera&theme=tokyonight&bg_color=0d1117&border_color=e48fcb&description_lines_count=3" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ErlangYudantara/ProjectUasWeb">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=ErlangYudantara&repo=ProjectUasWeb&theme=tokyonight&bg_color=0d1117&border_color=e48fcb&description_lines_count=3" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ErlangYudantara/Apps-SCM-SentraTahuTempe">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=ErlangYudantara&repo=Apps-SCM-SentraTahuTempe&theme=tokyonight&bg_color=0d1117&border_color=e48fcb&description_lines_count=3" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ErlangYudantara/job-queue-kelompok-4">
+        <img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=ErlangYudantara&repo=job-queue-kelompok-4&theme=tokyonight&bg_color=0d1117&border_color=e48fcb&description_lines_count=3" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 </div>
-
 ---
 
 <div align="center">
